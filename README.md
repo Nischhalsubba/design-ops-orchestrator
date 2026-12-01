@@ -99,3 +99,17 @@ flowchart LR
     CHECK --> REVIEW["Cross-discipline review"]
     REVIEW --> PR["Pull request"]
 ```
+
+## Reproducible local checks
+
+The application manifest specifies Node.js 24.x and npm 11.x (`npm@11.17.0`). From `app/`, install dependencies with the repository's npm workflow, then run:
+
+```bash
+npm start             # Gulp default development task
+npm run tokens        # Generate or refresh token outputs
+npm run check         # Lint and production build
+npm run test:a11y     # Accessibility audit
+npm run test:perf     # Performance audit
+```
+
+See the application README for environment setup. A listed script is not evidence that its latest run passed. Record the commit, command and result when reporting quality gates.
