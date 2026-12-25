@@ -12,6 +12,10 @@
 
 </div>
 
+![DesignOps Orchestrator](https://raw.githubusercontent.com/Nischhalsubba/Nischhalsubba/main/assets/card-design-ops-orchestrator.png)
+
+**Role:** Product design & front-end implementation — Nischhal Raj Subba, Freelance Lead Product Designer · **Status:** Live demo · [Open demo](https://nischhalsubba.github.io/design-ops-orchestrator/)
+
 ## Overview
 
 **DesignOps Orchestrator** explores how product-design decisions can remain connected as work moves from design systems and content into accessibility checks, performance considerations, implementation, and handoff.
